@@ -6,7 +6,6 @@
     "engines": {
         "vscode": "^1.110.0"
     },
-    "preview": true,
     "icon": "./resources/main.png",
     "publisher": "th3pool",
     "categories": [
